@@ -1,0 +1,14 @@
+{
+  "name": "nearsend",
+  "version": "1.0.0",
+  "description": "Share files and folders between any devices on your Wi-Fi from the browser. No app, no cloud, no size limit.",
+  "type": "module",
+  "main": "server.js",
+  "bin": { "nearsend": "server.js" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.2" },
+  "license": "MIT"
+}
