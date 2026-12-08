@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e1621">
+<title>NearSend</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 19h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="brand">
+    <img src="/icon.svg" alt="" width="36" height="36">
+    <div><strong>NearSend</strong><small>Share over your Wi-Fi</small></div>
+  </div>
+  <div class="me">
+    <small>You are</small>
+    <strong id="me-name">…</strong>
+    <small id="me-device"></small>
+  </div>
+</header>
+
+<main>
+  <p id="status" class="status" role="status">Connecting…</p>
+
+  <section aria-labelledby="peers-title">
+    <h2 id="peers-title">Nearby devices</h2>
+    <ul id="peers" class="peers"></ul>
+    <div id="empty" class="empty">
+      <p><strong>No other devices yet.</strong></p>
+      <p>Open this address on your phone or another computer on the same Wi-Fi:</p>
+      <ul id="urls" class="urls"></ul>
+    </div>
+  </section>
+
+  <section id="transfers-box" hidden aria-labelledby="transfers-title">
+    <h2 id="transfers-title">Transfers</h2>
+    <ul id="transfers" class="transfers"></ul>
+  </section>
+</main>
+
+<template id="peer-tpl">
+  <li><button type="button" class="peer">
+    <svg class="avatar" aria-hidden="true"><use href="#i-laptop"/></svg>
+    <span class="peer-text"><span class="peer-name"></span><span class="tag peer-device"></span></span>
+  </button></li>
+</template>
+
+<template id="transfer-tpl">
+  <li class="transfer">
+    <div class="t-head">
+      <span class="t-dir"></span>
+      <span class="t-title"></span>
+      <button type="button" class="t-cancel ghost small">Cancel</button>
+    </div>
+    <div class="t-name"></div>
+    <div class="bar"><div class="bar-fill"></div></div>
+    <div class="t-info"></div>
+    <button type="button" class="t-next primary small" hidden></button>
+    <ol class="t-files" hidden></ol>
+  </li>
+</template>
+
+<dialog id="send-dialog" aria-labelledby="send-title">
+  <div class="sheet">
+    <h3 id="send-title">Send to <span id="send-to"></span></h3>
+    <div id="drop" class="drop">
+      <p class="drop-hint">Drop files or folders here, or pick:</p>
+      <div class="pick">
+        <label class="btn">Files<input id="pick-files" type="file" multiple hidden></label>
+        <label class="btn" id="folder-label">Folder<input id="pick-folder" type="file" webkitdirectory multiple hidden></label>
+      </div>
+    </div>
+    <div id="selection" class="selection" hidden>
+      <div class="sel-head"><strong id="sel-summary"></strong><button type="button" id="sel-clear" class="ghost small">Clear</button></div>
+      <ul id="sel-names" class="names"></ul>
+    </div>
+    <p class="hint">Keep this tab open until the transfer finishes.</p>
+    <div class="actions">
+      <button type="button" id="send-close" class="ghost">Close</button>
+      <button type="button" id="send-go" class="primary" disabled>Send</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="in-dialog" aria-labelledby="in-title">
+  <div class="sheet">
+    <h3 id="in-title"><span id="in-from"></span> wants to send you</h3>
+    <p id="in-summary" class="in-summary"></p>
+    <ul id="in-names" class="names"></ul>
+    <p class="hint">Files save to your browser's downloads one at a time. If your browser asks to allow multiple downloads, tap Allow.</p>
+    <div class="actions">
+      <button type="button" id="in-decline" class="ghost">Decline</button>
+      <a id="in-accept" class="btn primary" href="#" download>Accept</a>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
