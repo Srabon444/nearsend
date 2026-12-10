@@ -7,6 +7,14 @@ Run one small Node server on any machine in your network. Open its address on yo
 open browser shows up as a device. Tap one, pick files or a folder, and they land in the other device's Downloads,
 one file after another.
 
+Pull the Docker image from Docker Hub:
+
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-nearsend-blue?logo=docker)](https://hub.docker.com/r/srbon444/nearsend)
+
+```bash
+docker pull srbon444/nearsend
+```
+
 ![Phone receiving a folder, one file at a time](docs/phone.png)
 
 ## Why another LocalSend-style tool?
