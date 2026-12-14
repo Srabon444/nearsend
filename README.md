@@ -1,4 +1,27 @@
-# NearSend
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="NearSend" width="355">
+  </picture>
+</p>
+
+<p align="center"><b>Share files and folders between devices on your Wi-Fi, straight from the browser.</b></p>
+
+<p align="center">
+  <img alt="Node >=22.2" src="https://img.shields.io/badge/Node-%3E%3D22.2-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="dependencies 0" src="https://img.shields.io/badge/dependencies-0-0ea5e9?style=flat-square">
+  <a href="https://hub.docker.com/r/srbon444/nearsend"><img alt="Docker Hub srbon444/nearsend" src="https://img.shields.io/badge/Docker%20Hub-srbon444%2Fnearsend-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
+  <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-075985?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="http://4.240.59.204:7070/">Live demo</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-to-use-it">How to use it</a> ·
+  <a href="#hosting">Hosting</a> ·
+  <a href="#security">Security</a>
+</p>
 
 Share files and whole folders between any devices on your Wi-Fi, straight from the browser.
 No app to install on phones, no cloud, no account, no file size limit.
