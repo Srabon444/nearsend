@@ -8,7 +8,7 @@
 <p align="center"><b>Share files and folders between devices on your Wi-Fi, straight from the browser.</b></p>
 
 <p align="center">
-  <img alt="Node >=22.2" src="https://img.shields.io/badge/Node-%3E%3D22.2-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="Node &gt;=22.2" src="https://img.shields.io/badge/Node-%3E%3D22.2-339933?style=flat-square&logo=nodedotjs&logoColor=white">
   <img alt="dependencies 0" src="https://img.shields.io/badge/dependencies-0-0ea5e9?style=flat-square">
   <a href="https://hub.docker.com/r/srbon444/nearsend"><img alt="Docker Hub srbon444/nearsend" src="https://img.shields.io/badge/Docker%20Hub-srbon444%2Fnearsend-2496ED?style=flat-square&logo=docker&logoColor=white"></a>
   <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-075985?style=flat-square"></a>
